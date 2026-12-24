@@ -26,7 +26,7 @@ int main(void){
     }
     if(pid2==0){//fils
         execlp("pwd", "pwd", NULL);
-        perror("Erreur pwd");
+        perror("Erreur execlp");
         exit(3);
     }
 
